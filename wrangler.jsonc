@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "dry-sun-9279",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-11",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sorin-video-db",
+      "database_id": "bfea4a6b-2f12-4ea0-8eec-0f2190856f70"
+    }
+  ]
+}
