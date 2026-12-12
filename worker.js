@@ -1,6 +1,6 @@
 
 const cors = {
-  "Access-Control-Allow-Origin": "https://sorin-video.pages.dev",
+  ""Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Methods": "GET, POST, DELETE, OPTIONS",
   "Access-Control-Allow-Headers": "Content-Type, X-Admin-Code"
 };
